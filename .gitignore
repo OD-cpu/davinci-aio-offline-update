@@ -1,0 +1,9 @@
+# Do not commit proprietary application or firmware payloads.
+*.exe
+*.dll
+*.bin
+*.msi
+*.zip
+*.bak
+*.tmp
+XYZware-Offline-AiO/
